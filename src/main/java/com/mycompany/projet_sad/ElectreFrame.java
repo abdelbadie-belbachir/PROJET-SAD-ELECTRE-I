@@ -293,7 +293,7 @@ public class ElectreFrame extends javax.swing.JFrame {
         btnSauvegarder = new javax.swing.JButton();
         btnAide = new javax.swing.JButton();
         jScrollPane1 = new javax.swing.JScrollPane();
-        tableDonnes = new javax.swing.JTable();
+        tableDonnees = new javax.swing.JTable();
         jScrollPane2 = new javax.swing.JScrollPane();
         txtResultats = new javax.swing.JTextArea();
 
@@ -334,7 +334,7 @@ public class ElectreFrame extends javax.swing.JFrame {
         btnAide.setText("Aide");
         btnAide.addActionListener(this::btnAideActionPerformed);
 
-        tableDonnes.setModel(new javax.swing.table.DefaultTableModel(
+        tableDonnees.setModel(new javax.swing.table.DefaultTableModel(
             new Object [][] {
                 {null, null, null, null},
                 {null, null, null, null},
@@ -348,7 +348,7 @@ public class ElectreFrame extends javax.swing.JFrame {
                 "Title 1", "Title 2", "Title 3", "Title 4"
             }
         ));
-        jScrollPane1.setViewportView(tableDonnes);
+        jScrollPane1.setViewportView(tableDonnees);
 
         txtResultats.setColumns(20);
         txtResultats.setRows(5);
@@ -498,7 +498,7 @@ public class ElectreFrame extends javax.swing.JFrame {
     private javax.swing.JLabel jLabel4;
     private javax.swing.JScrollPane jScrollPane1;
     private javax.swing.JScrollPane jScrollPane2;
-    private javax.swing.JTable tableDonnes;
+    private javax.swing.JTable tableDonnees;
     private javax.swing.JTextField txtNbAlt;
     private javax.swing.JTextField txtNbCrit;
     private javax.swing.JTextArea txtResultats;
