@@ -143,6 +143,9 @@
       <Properties>
         <Property name="text" type="java.lang.String" value="Generer"/>
       </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnGenererActionPerformed"/>
+      </Events>
     </Component>
     <Component class="javax.swing.JLabel" name="jLabel3">
       <Properties>
@@ -168,26 +171,41 @@
       <Properties>
         <Property name="text" type="java.lang.String" value="Exemple"/>
       </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnExempleActionPerformed"/>
+      </Events>
     </Component>
     <Component class="javax.swing.JButton" name="btnImporter">
       <Properties>
-        <Property name="text" type="java.lang.String" value="Importe CSV "/>
+        <Property name="text" type="java.lang.String" value="Importer CSV"/>
       </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnImporterActionPerformed"/>
+      </Events>
     </Component>
     <Component class="javax.swing.JButton" name="btnCalculer">
       <Properties>
         <Property name="text" type="java.lang.String" value="Calculer"/>
       </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnCalculerActionPerformed"/>
+      </Events>
     </Component>
     <Component class="javax.swing.JButton" name="btnSauvegarder">
       <Properties>
-        <Property name="text" type="java.lang.String" value="Sauvgarder"/>
+        <Property name="text" type="java.lang.String" value="Sauvegarder"/>
       </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnSauvegarderActionPerformed"/>
+      </Events>
     </Component>
     <Component class="javax.swing.JButton" name="btnAide">
       <Properties>
         <Property name="text" type="java.lang.String" value="Aide"/>
       </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnAideActionPerformed"/>
+      </Events>
     </Component>
     <Container class="javax.swing.JScrollPane" name="jScrollPane1">
       <AuxValues>

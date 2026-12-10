@@ -27,6 +27,7 @@ public class ElectreFrame extends javax.swing.JFrame {
      */
     public ElectreFrame() {
         initComponents();
+        btnExempleActionPerformed(null);
     }
     
     private DefaultTableModel creerModele(int m, int n) {
@@ -308,6 +309,7 @@ public class ElectreFrame extends javax.swing.JFrame {
         txtNbCrit.setText("3");
 
         btnGenerer.setText("Generer");
+        btnGenerer.addActionListener(this::btnGenererActionPerformed);
 
         jLabel3.setText("Seuil µc :");
 
@@ -318,14 +320,19 @@ public class ElectreFrame extends javax.swing.JFrame {
         txtSeuilD.setText("0.3");
 
         btnExemple.setText("Exemple");
+        btnExemple.addActionListener(this::btnExempleActionPerformed);
 
-        btnImporter.setText("Importe CSV ");
+        btnImporter.setText("Importer CSV");
+        btnImporter.addActionListener(this::btnImporterActionPerformed);
 
         btnCalculer.setText("Calculer");
+        btnCalculer.addActionListener(this::btnCalculerActionPerformed);
 
-        btnSauvegarder.setText("Sauvgarder");
+        btnSauvegarder.setText("Sauvegarder");
+        btnSauvegarder.addActionListener(this::btnSauvegarderActionPerformed);
 
         btnAide.setText("Aide");
+        btnAide.addActionListener(this::btnAideActionPerformed);
 
         tableDonnes.setModel(new javax.swing.table.DefaultTableModel(
             new Object [][] {
@@ -428,6 +435,30 @@ public class ElectreFrame extends javax.swing.JFrame {
 
         pack();
     }// </editor-fold>//GEN-END:initComponents
+
+    private void btnExempleActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnExempleActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnExempleActionPerformed
+
+    private void btnImporterActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnImporterActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnImporterActionPerformed
+
+    private void btnGenererActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnGenererActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnGenererActionPerformed
+
+    private void btnCalculerActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnCalculerActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnCalculerActionPerformed
+
+    private void btnSauvegarderActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnSauvegarderActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnSauvegarderActionPerformed
+
+    private void btnAideActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnAideActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnAideActionPerformed
 
     /**
      * @param args the command line arguments
